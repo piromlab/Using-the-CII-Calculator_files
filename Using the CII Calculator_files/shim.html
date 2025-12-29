@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://07xdfmxarhql9vgfhddaltktsqneeu9dnikuj63pr6wk8kvgrv-h842232647.scf.usercontent.goog/f763663d-9cd9-4881-8fd0-8c5fc1824ee7 -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImQ4ZWQ3YTU3YzkyMTgwYzk0YjI2MzE3ZjMzYjY5MWE4MWRlNzYzNTEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJhNzRlOGEwNzU0NGUtQ0lJX0NhbGN1bGF0b3JfSW50ZXJhY3RpdmVfTWFudWFsX1RoYWkuaHRtbC05NTIifSwiZXhwIjoxNzY1ODY2MDE0LCJpYXQiOjE3NjU4NjI0MTQsImFsZyI6IlJTMjU2In0.znKkCJqr9zAy4b0DEgoY2DR98CCWhX9yrG5XAcRfRCgB-OGUma43wC331MjoeK1OrBGGNV11hHYNORmCNqUJw8dHMcdIRyh7w7bmUjoelp-3nohOem8JSUaH6KcPeWuc-eOj-CLaWNTDCokmlT8FlHqUa07N9azhPwDZjh7-ZjyXiHL5UBu-m_sfy5ZFB-PgPkLgp3cEfRgzgg9cz546SYsEfbz_tPU8TTB1RQ-Ujcl3kbNUcpePZk-PhJo3aFy6B3tEhyYf85nftqnfM53OaACQzqxrfusxgW0ZGBAcKFw0-bya_0F3b1kKcj40Yv1wonD1p3XhJNp1rJgYWmILnQ","a74e8a07544e-CII_Calculator_Interactive_Manual_Thai.html-952")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือการใช้งานและการคำนวณ CII (Interactive CII Manual)</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" crossorigin="anonymous"></script>
+    <style>
+        /* Embedded CSS for specific chart container requirements */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        body {
+            font-family: 'Sarabun', sans-serif; /* Fallback to sans-serif if Sarabun not available */
+        }
+        .tab-active {
+            border-bottom: 2px solid #0ea5e9;
+            color: #0ea5e9;
+            font-weight: 600;
+        }
+        .step-card {
+            transition: all 0.3s ease;
+        }
+        .step-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+    </style>
+    <!-- Google Fonts for Thai support -->
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sticky{position:sticky}.top-0{top:0px}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mr-2{margin-right:0.5rem}.mr-3{margin-right:0.75rem}.mr-4{margin-right:1rem}.mt-1{margin-top:0.25rem}.mt-12{margin-top:3rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-auto{height:auto}.w-full{width:100%}.min-w-full{min-width:100%}.max-w-7xl{max-width:80rem}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.items-center{align-items:center}.justify-between{justify-content:space-between}.justify-around{justify-content:space-around}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-x-8 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem * var(--tw-space-x-reverse));margin-left:calc(2rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-gray-200 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(229 231 235 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-indigo-500{--tw-border-opacity:1;border-color:rgb(99 102 241 / var(--tw-border-opacity, 1))}.border-sky-500{--tw-border-opacity:1;border-color:rgb(14 165 233 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-indigo-100{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.bg-sky-100{--tw-bg-opacity:1;background-color:rgb(224 242 254 / var(--tw-bg-opacity, 1))}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-8{padding-top:2rem;padding-bottom:2rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-2{padding-bottom:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.font-sans{font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-green-400{--tw-text-opacity:1;color:rgb(74 222 128 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-indigo-500{--tw-text-opacity:1;color:rgb(99 102 241 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-orange-400{--tw-text-opacity:1;color:rgb(251 146 60 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-sky-500{--tw-text-opacity:1;color:rgb(14 165 233 / var(--tw-text-opacity, 1))}.text-sky-600{--tw-text-opacity:1;color:rgb(2 132 199 / var(--tw-text-opacity, 1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-500{--tw-text-opacity:1;color:rgb(234 179 8 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:border-indigo-300:hover{--tw-border-opacity:1;border-color:rgb(165 180 252 / var(--tw-border-opacity, 1))}.hover\:border-sky-300:hover{--tw-border-opacity:1;border-color:rgb(125 211 252 / var(--tw-border-opacity, 1))}.hover\:bg-sky-700:hover{--tw-bg-opacity:1;background-color:rgb(3 105 161 / var(--tw-bg-opacity, 1))}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.focus\:border-sky-500:focus{--tw-border-opacity:1;border-color:rgb(14 165 233 / var(--tw-border-opacity, 1))}.focus\:ring-sky-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(14 165 233 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:flex{display:flex}.sm\:hidden{display:none}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-8{grid-column:span 8 / span 8}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- Chosen Palette: Warm Neutral Background (Slate-50) with Maritime Blue Accents (Sky-500/Slate-800) for a professional, clean look. -->
+
+    <!-- Application Structure Plan:
+         The app is structured as a Single Page Application (SPA) with a tab-based navigation system.
+         1. **Dashboard/Overview**: Introduces the CII concept and prerequisites.
+         2. **Interactive Calculator**: The core feature. Allows users to simulate the calculation process described in the manual using real formulas and ship parameters. This transforms static math into an active learning tool.
+         3. **Process Workflows**: Converts the linear "Step 1, Step 2" instructions for Vessel/Fleet generation into interactive cards, reducing cognitive load.
+         4. **Reference Data**: Makes the complex static tables (Reduction Factors, d-vectors) searchable and filterable.
+         Why this structure? It separates the "Doing" (Calculator) from the "Learning" (Workflows/Data), allowing users to explore based on their immediate need (calculating a value vs. learning the software steps).
+    -->
+
+    <!-- Visualization & Content Choices:
+         1. **Calculator - Rating Gauge (Chart.js)**: A doughnut/gauge chart to visualize the Attained CII against the Required CII boundaries (A-E). Goal: Inform & Compare. Interaction: Updates dynamically with input changes.
+         2. **Reference - Trends (Chart.js)**: A line chart showing the Reduction Factor (Z%) increasing over years. Goal: Change/Trend. Interaction: None (static trend reference).
+         3. **Process Steps (HTML/CSS)**: Card-based layout with hover effects. Goal: Inform/Guide. Replaces plain lists for better readability.
+         4. **Data Tables (HTML/JS)**: Dynamic tables that filter based on Ship Type selection. Goal: Organize.
+         CONFIRMATION: NO SVG graphics used. NO Mermaid JS used.
+    -->
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl mr-2">🚢</span>
+                    <h1 class="text-xl font-bold text-slate-800 tracking-tight">คู่มือการคำนวณ CII และการใช้งาน</h1>
+                </div>
+                <div class="hidden sm:flex space-x-8 items-center" id="nav-menu">
+                    <button onclick="switchTab(&#39;overview&#39;)" class="nav-btn tab-active px-3 py-2 text-sm font-medium" data-tab="overview">ภาพรวม</button>
+                    <button onclick="switchTab(&#39;calculator&#39;)" class="nav-btn px-3 py-2 text-sm font-medium text-slate-500 hover:text-slate-700" data-tab="calculator">เครื่องคำนวณจำลอง</button>
+                    <button onclick="switchTab(&#39;workflow&#39;)" class="nav-btn px-3 py-2 text-sm font-medium text-slate-500 hover:text-slate-700" data-tab="workflow">ขั้นตอนการใช้งาน</button>
+                    <button onclick="switchTab(&#39;reference&#39;)" class="nav-btn px-3 py-2 text-sm font-medium text-slate-500 hover:text-slate-700" data-tab="reference">ข้อมูลอ้างอิง</button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu placeholder for responsiveness -->
+        <div class="sm:hidden flex justify-around border-t border-gray-200 py-2 bg-gray-50">
+            <button onclick="switchTab(&#39;overview&#39;)" class="text-xs p-2">ภาพรวม</button>
+            <button onclick="switchTab(&#39;calculator&#39;)" class="text-xs p-2">คำนวณ</button>
+            <button onclick="switchTab(&#39;workflow&#39;)" class="text-xs p-2">ขั้นตอน</button>
+            <button onclick="switchTab(&#39;reference&#39;)" class="text-xs p-2">อ้างอิง</button>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+        <!-- SECTION: OVERVIEW -->
+        <section id="overview" class="tab-content block animate-fade-in">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Intro Text -->
+                <div class="lg:col-span-2 space-y-6">
+                    <div class="bg-white rounded-lg shadow-sm p-6 border-l-4 border-sky-500">
+                        <h2 class="text-2xl font-bold mb-4 text-slate-800">เกี่ยวกับ CII Calculator</h2>
+                        <p class="text-slate-600 mb-4 leading-relaxed">
+                            เครื่องมือคำนวณ CII ช่วยให้เรือสามารถคำนวณและจัดทำเอกสาร <strong>CII ประจำปีที่บรรลุผล (Attained Annual CII)</strong> และตรวจสอบกับ <strong>CII ประจำปีที่กำหนด (Required Annual CII)</strong> เพื่อกำหนดระดับการจัดอันดับความเข้มข้นของการปล่อยคาร์บอน (A-E)
+                        </p>
+                        <p class="text-slate-600 leading-relaxed">
+                            ระบบนี้ช่วยให้ผู้ประกอบการปฏิบัติตามข้อกำหนดของ IMO ที่มีผลบังคับใช้ตั้งแต่เดือนมกราคม 2023 โดยพิจารณาจากการปล่อย CO₂ เทียบกับระยะทางและปริมาณสินค้า
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <h3 class="font-semibold text-lg mb-2 flex items-center"><span class="mr-2">📋</span> ข้อกำหนดเบื้องต้น</h3>
+                            <p class="text-sm text-slate-500">ก่อนเริ่มใช้งาน ต้องตั้งค่า <strong>CII Ship Type</strong> และข้อมูลอื่นๆ ในโมดูลย่อย <em>Vessel Particulars &gt; Principle - CII</em> ให้เรียบร้อย</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <h3 class="font-semibold text-lg mb-2 flex items-center"><span class="mr-2">📊</span> ระดับการจัดอันดับ</h3>
+                            <ul class="text-sm text-slate-500 space-y-1">
+                                <li><span class="font-bold text-green-600">A</span> - Major Superior (ดีเยี่ยมมาก)</li>
+                                <li><span class="font-bold text-green-400">B</span> - Minor Superior (ดีเยี่ยมรองลงมา)</li>
+                                <li><span class="font-bold text-yellow-500">C</span> - Moderate (ปานกลาง)</li>
+                                <li><span class="font-bold text-orange-400">D</span> - Minor Inferior (ด้อยกว่าเล็กน้อย)</li>
+                                <li><span class="font-bold text-red-500">E</span> - Inferior (ด้อยกว่ามาก)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reduction Factor Chart -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <h3 class="font-bold text-slate-700 mb-4 text-center">แนวโน้มปัจจัยการลด (Reduction Factor Z%)</h3>
+                    <p class="text-xs text-slate-400 mb-4 text-center">ค่า Z จะเพิ่มขึ้นทุกปี ทำให้เกณฑ์ CII เข้มงวดขึ้น</p>
+                    <div class="chart-container">
+                        <canvas id="reductionFactorChart" width="268" height="280" style="display: block; box-sizing: border-box; height: 350px; width: 336px;"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: CALCULATOR SIMULATOR -->
+        <section id="calculator" class="tab-content hidden animate-fade-in">
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-slate-800">เครื่องคำนวณ CII จำลอง</h2>
+                <p class="text-slate-600">ทดลองกรอกข้อมูลเพื่อทำความเข้าใจสูตรการคำนวณและเกณฑ์การจัดอันดับ (อ้างอิงสูตรจากคู่มือ)</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Input Panel -->
+                <div class="lg:col-span-4 space-y-6">
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-200">
+                        <h3 class="font-semibold text-lg mb-4 text-sky-600 border-b pb-2">1. ข้อมูลเรือ (Vessel Data)</h3>
+                        
+                        <label class="block mb-3">
+                            <span class="text-sm font-medium text-slate-700">ปี (Year)</span>
+                            <select id="calcYear" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm bg-slate-50 p-2 border focus:border-sky-500 focus:ring-sky-500">
+                                <option value="2020">2020 (Z=1%)</option>
+                                <option value="2021">2021 (Z=2%)</option>
+                                <option value="2022">2022 (Z=3%)</option>
+                                <option value="2023" selected="">2023 (Z=5%)</option>
+                                <option value="2024">2024 (Z=7%)</option>
+                                <option value="2025">2025 (Z=9%)</option>
+                            </select>
+                        </label>
+
+                        <label class="block mb-3">
+                            <span class="text-sm font-medium text-slate-700">ประเภทเรือ (Ship Type)</span>
+                            <select id="calcShipType" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm bg-slate-50 p-2 border focus:border-sky-500 focus:ring-sky-500">
+                                <option value="Bulk Carrier">Bulk Carrier</option>
+                                <option value="Gas Carrier">Gas Carrier</option>
+                                <option value="Tanker">Tanker</option>
+                                <option value="Container ship">Container ship</option>
+                                <option value="General cargo ship">General cargo ship</option>
+                                <option value="Refrigerated cargo carrier">Refrigerated cargo carrier</option>
+                                <option value="LNG Carrier">LNG Carrier</option>
+                            </select>
+                        </label>
+
+                        <label class="block mb-3">
+                            <span class="text-sm font-medium text-slate-700">ความจุ (Capacity - DWT/GT)</span>
+                            <input type="number" id="calcCapacity" value="50000" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm bg-slate-50 p-2 border focus:border-sky-500 focus:ring-sky-500">
+                            <span class="text-xs text-slate-400">Deadweight หรือ Gross Tonnage ตามประเภทเรือ</span>
+                        </label>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-200">
+                        <h3 class="font-semibold text-lg mb-4 text-sky-600 border-b pb-2">2. ข้อมูลการเดินเรือ (Voyage)</h3>
+                        
+                        <label class="block mb-3">
+                            <span class="text-sm font-medium text-slate-700">ระยะทางรวม (Annual Distance - NM)</span>
+                            <input type="number" id="calcDistance" value="45000" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm bg-slate-50 p-2 border focus:border-sky-500 focus:ring-sky-500">
+                        </label>
+
+                        <label class="block mb-3">
+                            <span class="text-sm font-medium text-slate-700">การปล่อย CO₂ รวม (ตัน)</span>
+                            <input type="number" id="calcCo2" value="12000" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm bg-slate-50 p-2 border focus:border-sky-500 focus:ring-sky-500">
+                            <span class="text-xs text-slate-400">คำนวณจาก Fuel Mass × Conversion Factor</span>
+                        </label>
+
+                        <button onclick="calculateCII()" class="w-full mt-4 bg-sky-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-sky-700 transition duration-300 shadow-md">
+                            คำนวณผลลัพธ์ (Calculate)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Results Panel -->
+                <div class="lg:col-span-8 space-y-6">
+                    <!-- Score Cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="bg-white p-4 rounded-lg shadow border-l-4 border-blue-500">
+                            <div class="text-xs text-slate-500 uppercase font-bold">Attained CII (บรรลุผล)</div>
+                            <div class="text-2xl font-bold text-slate-800 mt-1" id="resAttained">5.333</div>
+                            <div class="text-xs text-slate-400 mt-1">กรัม CO₂ / ตัน-ไมล์</div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow border-l-4 border-indigo-500">
+                            <div class="text-xs text-slate-500 uppercase font-bold">Required CII (เป้าหมาย)</div>
+                            <div class="text-2xl font-bold text-slate-800 mt-1" id="resRequired">5.385</div>
+                            <div class="text-xs text-slate-400 mt-1">อิงตามปีและประเภทเรือ</div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow border-l-4 border-emerald-500">
+                            <div class="text-xs text-slate-500 uppercase font-bold">CII Rating (ผลลัพธ์)</div>
+                            <div class="text-3xl font-extrabold text-slate-800 mt-1" id="resRating" style="color: rgb(234, 179, 8);">C</div>
+                            <div class="text-xs text-slate-400 mt-1">สถานะ: <span id="resRatingStatus">Moderate</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Visualization -->
+                    <div class="bg-white p-6 rounded-lg shadow-sm h-auto">
+                        <h4 class="font-bold text-slate-700 mb-2">ภาพรวมการจัดอันดับ (Rating Visualization)</h4>
+                        <p class="text-sm text-slate-500 mb-4">กราฟแสดงตำแหน่งของเรือของคุณเทียบกับเกณฑ์ A-E</p>
+                        <div class="chart-container">
+                            <canvas id="ciiRatingChart" height="0" style="display: block; box-sizing: border-box; height: 0px; width: 0px;" width="0"></canvas>
+                        </div>
+                        <div class="mt-4 p-4 bg-slate-50 rounded text-sm text-slate-600 border border-slate-200">
+                            <strong>คำอธิบายสูตร:</strong><br>
+                            Rating คำนวณจากอัตราส่วน Attained / Required<br>
+                            เรือจะได้เกรด A หากค่าที่ได้ต่ำกว่าเกณฑ์ d1 และเกรด E หากสูงกว่าเกณฑ์ d4
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: WORKFLOW GUIDE -->
+        <section id="workflow" class="tab-content hidden animate-fade-in">
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold text-slate-800">ขั้นตอนการใช้งานระบบ (Workflow)</h2>
+                <p class="text-slate-600">คู่มือแบบโต้ตอบสำหรับการสร้างรายงาน CII ทั้งแบบรายเรือและแบบกองเรือ</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Vessel Workflow -->
+                <div>
+                    <h3 class="text-xl font-bold text-sky-700 mb-4 flex items-center">
+                        <span class="bg-sky-100 p-2 rounded-full mr-3 text-2xl">🚢</span> 
+                        การสร้าง Rating สำหรับเรือ (Vessel)
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="step-card bg-white p-4 rounded-lg border border-gray-200 shadow-sm hover:border-sky-300">
+                            <div class="flex">
+                                <div class="font-bold text-sky-500 mr-4 text-xl">01</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800">เข้าสู่เมนู</h4>
+                                    <p class="text-sm text-slate-600 mt-1">ไปที่ Operations &gt; Environmental Mgt &gt; CII Calculator</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-card bg-white p-4 rounded-lg border border-gray-200 shadow-sm hover:border-sky-300">
+                            <div class="flex">
+                                <div class="font-bold text-sky-500 mr-4 text-xl">02</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800">กรองข้อมูล (Filter)</h4>
+                                    <p class="text-sm text-slate-600 mt-1">ในแท็บ Vessel ระบุ: เรือ (Vessel), ปี (Year From/To), และไตรมาส (Quarter)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-card bg-white p-4 rounded-lg border border-gray-200 shadow-sm hover:border-sky-300">
+                            <div class="flex">
+                                <div class="font-bold text-sky-500 mr-4 text-xl">03</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800">คำนวณ (Calculate)</h4>
+                                    <p class="text-sm text-slate-600 mt-1">คลิกปุ่ม Calculate ระบบจะดึงข้อมูลจาก Electronic Logs มาแสดงผล</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-card bg-white p-4 rounded-lg border border-gray-200 shadow-sm hover:border-sky-300">
+                            <div class="flex">
+                                <div class="font-bold text-sky-500 mr-4 text-xl">04</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800">แก้ไขและส่งออก</h4>
+                                    <p class="text-sm text-slate-600 mt-1">คลิกขวาเพื่อเลือก "Edit Projections" หากต้องการปรับแก้ข้อมูลเชื้อเพลิง หรือ "Export to Excel" เพื่อทำรายงาน</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fleet Workflow -->
+                <div>
+                    <h3 class="text-xl font-bold text-indigo-700 mb-4 flex items-center">
+                        <span class="bg-indigo-100 p-2 rounded-full mr-3 text-2xl">🏘️</span> 
+                        การสร้าง Rating สำหรับกองเรือ (Fleet)
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="step-card bg-white p-4 rounded-lg border border-gray-200 shadow-sm hover:border-indigo-300">
+                            <div class="flex">
+                                <div class="font-bold text-indigo-500 mr-4 text-xl">01</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800">เลือกแท็บ Fleet</h4>
+                                    <p class="text-sm text-slate-600 mt-1">บนหน้าจอ CII Calculator ให้เปลี่ยนไปที่แท็บ Fleet</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-card bg-white p-4 rounded-lg border border-gray-200 shadow-sm hover:border-indigo-300">
+                            <div class="flex">
+                                <div class="font-bold text-indigo-500 mr-4 text-xl">02</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800">ระบุกลุ่มเป้าหมาย</h4>
+                                    <p class="text-sm text-slate-600 mt-1">กรองตาม Office, Pool, Vessel Group หรือ Vessel Type</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-card bg-white p-4 rounded-lg border border-gray-200 shadow-sm hover:border-indigo-300">
+                            <div class="flex">
+                                <div class="font-bold text-indigo-500 mr-4 text-xl">03</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800">ดูภาพรวม</h4>
+                                    <p class="text-sm text-slate-600 mt-1">คลิก Calculate เพื่อดู Rating ของเรือทุกลำในรายการ</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-card bg-white p-4 rounded-lg border border-gray-200 shadow-sm hover:border-indigo-300">
+                            <div class="flex">
+                                <div class="font-bold text-indigo-500 mr-4 text-xl">04</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-800">เจาะลึก (Drill-down)</h4>
+                                    <p class="text-sm text-slate-600 mt-1">คลิกขวาที่เรือที่ต้องการแล้วเลือก "View Details" เพื่อดูข้อมูลเชิงลึก</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: REFERENCE DATA -->
+        <section id="reference" class="tab-content hidden animate-fade-in">
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-slate-800">ข้อมูลอ้างอิงและพารามิเตอร์ (Reference Data)</h2>
+                <p class="text-slate-600">ตารางค่าคงที่สำหรับการคำนวณ CII Ref และขอบเขต Rating</p>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-sm overflow-hidden mb-8">
+                <div class="p-4 bg-slate-100 border-b border-gray-200 flex justify-between items-center">
+                    <h3 class="font-bold text-slate-700">พารามิเตอร์ประเภทเรือ (Ship Type Parameters)</h3>
+                    <input type="text" id="tableSearch" onkeyup="filterTable()" placeholder="ค้นหาประเภทเรือ..." class="px-3 py-1 text-sm border rounded-md">
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200" id="paramsTable">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Ship Type</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Capacity Type</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">a</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">c</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">d1 (A boundary)</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">d4 (E boundary)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200 text-sm">
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-medium text-slate-900">Bulk Carrier</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">DWT</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">4745</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.622</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.86</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">1.18</td>
+                    </tr>
+                
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-medium text-slate-900">Gas Carrier</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">DWT</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">8104</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.639</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.85</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">1.25</td>
+                    </tr>
+                
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-medium text-slate-900">Tanker</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">DWT</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">5247</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.61</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.82</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">1.28</td>
+                    </tr>
+                
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-medium text-slate-900">Container ship</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">DWT</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">1984</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.489</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.83</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">1.19</td>
+                    </tr>
+                
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-medium text-slate-900">General cargo ship</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">DWT</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">588</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.3885</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.83</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">1.19</td>
+                    </tr>
+                
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-medium text-slate-900">Refrigerated cargo carrier</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">DWT</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">4600</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.557</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.78</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">1.2</td>
+                    </tr>
+                
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-medium text-slate-900">LNG Carrier</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">DWT</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">9.827</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">0.89</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">1.13</td>
+                    </tr>
+                </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-sm overflow-hidden p-6">
+                <h3 class="font-bold text-slate-700 mb-4">สูตรการคำนวณหลัก</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-600">
+                    <div class="bg-slate-50 p-4 rounded border">
+                        <p class="font-mono text-xs text-slate-400 mb-1">สูตรหา Rating</p>
+                        <p class="font-semibold">CII Rating = Attained CII / Required CII</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded border">
+                        <p class="font-mono text-xs text-slate-400 mb-1">สูตรหา Required CII</p>
+                        <p class="font-semibold">Required CII = ((100 - Z) / 100) × CII Ref</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded border">
+                        <p class="font-mono text-xs text-slate-400 mb-1">สูตรหา Attained CII</p>
+                        <p class="font-semibold">Attained CII = (CO₂ Emissions) / (Capacity × Distance)</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded border">
+                        <p class="font-mono text-xs text-slate-400 mb-1">สูตรหา CII Ref</p>
+                        <p class="font-semibold">CII Ref = a × Capacity⁻ᶜ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-white py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-sm text-slate-400">พัฒนาขึ้นเพื่อประกอบการเรียนรู้คู่มือ CII Calculator</p>
+            <p class="text-xs text-slate-500 mt-2">อ้างอิงข้อมูลจากเอกสาร "Using the CII Calculator"</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // --- DATA STORAGE ---
+        // Reduction Factors (Z)
+        const reductionFactors = {
+            2019: 0, 2020: 1, 2021: 2, 2022: 3, 2023: 5, 
+            2024: 7, 2025: 9, 2026: 11, 2027: 13, 2028: 15, 2029: 17, 2030: 19
+        };
+
+        // Ship Parameters (a, c, d vectors)
+        // Note: Simplified logic for main categories. Complex logic (e.g. DWT split) handled in calculation function.
+        const shipParams = [
+            { type: "Bulk Carrier", cap: "DWT", a: 4745, c: 0.622, d1: 0.86, d2: 0.94, d3: 1.06, d4: 1.18, note: "If DWT < 279,000" },
+            { type: "Gas Carrier", cap: "DWT", a: 8104, c: 0.639, d1: 0.85, d2: 0.95, d3: 1.06, d4: 1.25, note: "If DWT < 65,000" },
+            { type: "Tanker", cap: "DWT", a: 5247, c: 0.610, d1: 0.82, d2: 0.93, d3: 1.08, d4: 1.28, note: "" },
+            { type: "Container ship", cap: "DWT", a: 1984, c: 0.489, d1: 0.83, d2: 0.94, d3: 1.07, d4: 1.19, note: "" },
+            { type: "General cargo ship", cap: "DWT", a: 588, c: 0.3885, d1: 0.83, d2: 0.94, d3: 1.06, d4: 1.19, note: "If DWT < 20,000" },
+            { type: "Refrigerated cargo carrier", cap: "DWT", a: 4600, c: 0.557, d1: 0.78, d2: 0.91, d3: 1.07, d4: 1.20, note: "" },
+            { type: "LNG Carrier", cap: "DWT", a: 9.827, c: 0.000, d1: 0.89, d2: 0.98, d3: 1.06, d4: 1.13, note: "If DWT >= 100,000" }
+        ];
+
+        // --- NAVIGATION LOGIC ---
+        function switchTab(tabId) {
+            // Hide all sections
+            document.querySelectorAll('.tab-content').forEach(el => {
+                el.classList.add('hidden');
+            });
+            // Show selected section
+            document.getElementById(tabId).classList.remove('hidden');
+
+            // Update tab styles
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('tab-active', 'text-slate-800');
+                btn.classList.add('text-slate-500');
+                if(btn.dataset.tab === tabId) {
+                    btn.classList.add('tab-active', 'text-slate-800');
+                    btn.classList.remove('text-slate-500');
+                }
+            });
+
+            // Trigger chart updates if needed
+            if(tabId === 'calculator') {
+                calculateCII(); 
+            }
+        }
+
+        // --- CALCULATOR LOGIC ---
+        let ciiChartInstance = null;
+
+        function getShipConfig(type, capacity) {
+            // Simplified logic to handle some DWT splits mentioned in manual
+            // In a full app, this would be more granular.
+            // Using "default" values from shipParams array for simulation.
+            return shipParams.find(s => s.type === type);
+        }
+
+        function calculateCII() {
+            // 1. Get Inputs
+            const year = parseInt(document.getElementById('calcYear').value);
+            const type = document.getElementById('calcShipType').value;
+            const capacity = parseFloat(document.getElementById('calcCapacity').value);
+            const distance = parseFloat(document.getElementById('calcDistance').value);
+            const co2 = parseFloat(document.getElementById('calcCo2').value); // metric tons
+
+            // 2. Constants
+            const z = reductionFactors[year] || 0;
+            const config = getShipConfig(type, capacity);
+            
+            if(!config || !capacity || !distance || !co2) return;
+
+            // 3. Calculation
+            // Attained CII = (CO2 * 10^6) / (Capacity * Distance)  --- CO2 usually in grams for CII
+            // Input CO2 is tons, convert to grams: * 1,000,000
+            const attained = (co2 * 1000000) / (capacity * distance);
+
+            // Required CII
+            // CII Ref = a * Capacity^(-c)
+            let ciiRef = config.a * Math.pow(capacity, -config.c);
+            
+            // Special cases from manual (e.g. Bulk Carrier > 279k) would go here
+            // Implementing basics for interactive demo
+            
+            const required = ((100 - z) / 100) * ciiRef;
+            
+            const ratingRatio = attained / required;
+
+            // 4. Determine Rating
+            let rating = '';
+            let status = '';
+            let color = '';
+
+            // Using d vectors
+            if (ratingRatio < config.d1) { rating = 'A'; status = 'Major Superior'; color = '#16a34a'; }
+            else if (ratingRatio < config.d2) { rating = 'B'; status = 'Minor Superior'; color = '#4ade80'; }
+            else if (ratingRatio < config.d3) { rating = 'C'; status = 'Moderate'; color = '#eab308'; }
+            else if (ratingRatio < config.d4) { rating = 'D'; status = 'Minor Inferior'; color = '#fb923c'; }
+            else { rating = 'E'; status = 'Inferior'; color = '#ef4444'; }
+
+            // 5. Update UI
+            document.getElementById('resAttained').innerText = attained.toFixed(3);
+            document.getElementById('resRequired').innerText = required.toFixed(3);
+            document.getElementById('resRating').innerText = rating;
+            document.getElementById('resRating').style.color = color;
+            document.getElementById('resRatingStatus').innerText = status;
+
+            // 6. Update Chart
+            updateRatingChart(attained, required, config);
+        }
+
+        function updateRatingChart(attained, required, config) {
+            const ctx = document.getElementById('ciiRatingChart').getContext('2d');
+            
+            // Calculate boundaries relative to Required
+            const boundaryA = config.d1 * required;
+            const boundaryB = config.d2 * required;
+            const boundaryC = config.d3 * required;
+            const boundaryD = config.d4 * required;
+            const maxVal = Math.max(attained, boundaryD * 1.2);
+
+            if (ciiChartInstance) {
+                ciiChartInstance.destroy();
+            }
+
+            ciiChartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Vessel Performance'],
+                    datasets: [
+                        {
+                            label: 'Attained CII',
+                            data: [attained],
+                            backgroundColor: 'black',
+                            barThickness: 20,
+                            z: 10 // draw on top
+                        },
+                        // Background zones (stacked bar trick or simple floating bars)
+                        // Simplified: Using a horizontal bar to show ranges is better, but vertical is easier to implement quickly with single dataset
+                        // Let's use a "Floating Bar" approach or simple lines. 
+                        // For simplicity in this demo: A bar chart where we draw horizontal lines via a plugin or just compare bars.
+                        // Better approach for clarity: Compare Attained vs Required side by side
+                        {
+                            label: 'Required CII (Target)',
+                            data: [required],
+                            backgroundColor: '#eab308', // Yellow (C boundary approx)
+                            barThickness: 40,
+                            grouped: false // Overlap
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: { display: true, text: 'CII Value (gCO2/dwt-nm)' },
+                            grid: {
+                                color: (context) => {
+                                    if (context.tick.value === 0) return '#000000';
+                                    return '#e5e7eb';
+                                }
+                            }
+                        }
+                    },
+                    plugins: {
+                        annotation: {
+                            // Note: Chart.js annotation plugin not loaded to keep dependency low.
+                            // We will use standard tooltip to explain.
+                        },
+                        tooltip: {
+                            callbacks: {
+                                footer: (tooltipItems) => {
+                                    return `Boundaries:\nA < ${boundaryA.toFixed(2)}\nB < ${boundaryB.toFixed(2)}\nC < ${boundaryC.toFixed(2)}\nD < ${boundaryD.toFixed(2)}`;
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        // --- REFERENCE DATA TABLE POPULATION ---
+        function populateTable() {
+            const tbody = document.querySelector('#paramsTable tbody');
+            tbody.innerHTML = '';
+            shipParams.forEach(ship => {
+                const row = `
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-medium text-slate-900">${ship.type}</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">${ship.cap}</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">${ship.a}</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">${ship.c}</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">${ship.d1}</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-slate-500">${ship.d4}</td>
+                    </tr>
+                `;
+                tbody.innerHTML += row;
+            });
+        }
+
+        function filterTable() {
+            const input = document.getElementById("tableSearch");
+            const filter = input.value.toUpperCase();
+            const table = document.getElementById("paramsTable");
+            const tr = table.getElementsByTagName("tr");
+
+            for (let i = 0; i < tr.length; i++) {
+                const td = tr[i].getElementsByTagName("td")[0];
+                if (td) {
+                    const txtValue = td.textContent || td.innerText;
+                    if (txtValue.toUpperCase().indexOf(filter) > -1) {
+                        tr[i].style.display = "";
+                    } else {
+                        tr[i].style.display = "none";
+                    }
+                }
+            }
+        }
+
+        // --- INITIALIZATION ---
+        window.onload = function() {
+            // Init Reduction Factor Chart
+            const ctxRef = document.getElementById('reductionFactorChart').getContext('2d');
+            new Chart(ctxRef, {
+                type: 'line',
+                data: {
+                    labels: Object.keys(reductionFactors),
+                    datasets: [{
+                        label: 'Reduction Factor (Z%)',
+                        data: Object.values(reductionFactors),
+                        borderColor: '#0ea5e9', // Sky 500
+                        backgroundColor: 'rgba(14, 165, 233, 0.1)',
+                        fill: true,
+                        tension: 0.1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false }
+                    },
+                    scales: {
+                        y: { title: { display: true, text: 'Percentage (%)' } }
+                    }
+                }
+            });
+
+            // Init Table
+            populateTable();
+
+            // Run initial calc
+            calculateCII();
+        };
+
+    </script>
+
+</body></html>
